@@ -4,7 +4,7 @@ Tags:              taxonomy, term, meta, metadata, icon
 Requires PHP:      7.4
 Requires at least: 6.4
 Tested up to:      7.2
-Stable tag:        2.0.0
+Stable tag:        2.0.1
 License:           GPLv2 or later
 License URI:       http://www.gnu.org/licenses/gpl-2.0.html
 Donate link:       https://ko-fi.com/jjj
@@ -86,6 +86,9 @@ The WordPress support forums: https://wordpress.org/support/plugin/wp-term-icons
 https://github.com/stuttter/wp-term-icons/
 
 == Changelog ==
+
+= 2.0.1 =
+* Declare compatibility with WordPress 7.2.
 
 = 2.0.0 =
 * Update base class
